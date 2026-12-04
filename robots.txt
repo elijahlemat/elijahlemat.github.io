@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://elijahlemat.fr/sitemap.xml
+Sitemap: https://elijahlemat.netlify.app/sitemap.xml
