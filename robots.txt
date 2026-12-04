@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://elijahlematd-ai.github.io/elay.jah/sitemap.xml
+Sitemap: https://elijahlemat.github.io/sitemap.xml
