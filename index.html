@@ -20,8 +20,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Pinyon+Script&amp;family=DM+Serif+Display:ital@0;1&amp;family=Inter:wght@400;500;600&amp;display=swap">
 <style>
-html,body,*{cursor:url(images/curseur-rouge.png) 3 2,auto}
-a,a *,button,iframe{cursor:url(images/curseur-rouge-lien.png) 3 2,pointer}
+html,body,*{cursor:url(images/curseur-fourrure.png) 2 0,auto}
+a,a *,button,iframe{cursor:url(images/curseur-fourrure-lien.png) 2 0,pointer}
 body{margin:0;background:#4A0F13}
 a{color:#FFFFFF}a:hover{color:#FF4D55}
 .paper{background-color:#4A0F13}
@@ -36,6 +36,9 @@ a{color:#FFFFFF}a:hover{color:#FF4D55}
 .card{text-decoration:none;color:#FFFFFF}
 .card img{transition:transform .6s ease}
 .card:hover img{transform:scale(1.04)}
+.track{animation:defile 28s linear infinite}
+@keyframes defile{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+@media (prefers-reduced-motion: reduce){.track{animation:none}}
 </style>
 <style>img{max-width:100%}*{box-sizing:border-box}</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Elijah Le Mat Dembélé", "alternateName": "Elijah Le Mat", "givenName": "Elijah", "familyName": "Le Mat Dembélé", "jobTitle": "Directrice artistique / Cheffe de projet", "url": "https://elijahlemat.netlify.app/", "image": "https://elijahlemat.netlify.app/images/elijah-le-mat-portrait.jpg", "knowsAbout": ["Direction artistique", "Communication musicale", "Management d’artistes", "Gestion de projet"]}</script>
@@ -68,7 +71,7 @@ a{color:#FFFFFF}a:hover{color:#FF4D55}
 <section style="max-width: 1360px; margin: 0 auto; padding: 24px 40px 120px; position: relative">
 <div style="display: flex; flex-wrap: wrap; gap: 0; align-items: stretch">
 <div style="flex: 0 0 220px; align-self: center; padding-right: 32px; box-sizing: content-box">
-<img src="images/elijah-le-mat-portrait.jpg" alt="Portrait d’Elijah Le Mat" style="width: 220px; height: 220px; border-radius: 50%; object-fit: cover; object-position: 62% 28%; display: block; border: 3px solid #A8585C">
+<img src="images/elijah-le-mat-portrait.jpg" alt="Portrait d’Elijah Le Mat" style="width: 220px; height: 220px; object-fit: cover; object-position: 62% 28%; display: block; border: 3px solid #A8585C">
 </div>
 <div style="flex: 1 1 520px; min-width: 0; background: #5C0A0F; color: #FFFFFF; border: 1px solid #7A1117; padding: 32px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px">
 <h1 style="margin: 0; font-family: 'Pinyon Script', cursive; font-weight: 400; font-size: clamp(40px, 4.6vw, 72px); line-height: 1.1; letter-spacing: 0; color: #FFFFFF">Elijah Le Mat <span style="color: #F4B9B9">Dembélé</span></h1>
@@ -134,7 +137,9 @@ a{color:#FFFFFF}a:hover{color:#FF4D55}
 </section>
 
 <div style="background: #3E0508; color: #FFFFFF; padding: 14px 0; overflow: hidden">
-<p style="margin: 0; white-space: nowrap; text-align: center; font-family: 'DM Serif Display', serif; font-size: 15px; word-spacing: 0.2em">Elijah Le Mat <span style="padding: 0 36px">Direction artistique</span> Elijah Le Mat <span style="padding: 0 36px">Cheffe de projet</span> Elijah Le Mat <span style="padding: 0 36px">Communication musicale</span> Elijah Le Mat <span style="padding: 0 36px">Management d’artistes</span></p>
+<div class="marquee" style="overflow: hidden">
+<div class="track" style="display: flex; width: max-content; font-family: 'DM Serif Display', serif; font-size: 15px; white-space: nowrap"><span style="flex: none; padding-right: 36px">Elijah Le Mat <span style="padding: 0 36px">Direction artistique</span> Elijah Le Mat <span style="padding: 0 36px">Cheffe de projet</span> Elijah Le Mat <span style="padding: 0 36px">Communication musicale</span> Elijah Le Mat <span style="padding: 0 36px">Management d’artistes</span></span><span aria-hidden="true" style="flex: none; padding-right: 36px">Elijah Le Mat <span style="padding: 0 36px">Direction artistique</span> Elijah Le Mat <span style="padding: 0 36px">Cheffe de projet</span> Elijah Le Mat <span style="padding: 0 36px">Communication musicale</span> Elijah Le Mat <span style="padding: 0 36px">Management d’artistes</span></span></div>
+</div>
 </div>
 
 <section style="background: #5C0A0F; color: #FFFFFF">
