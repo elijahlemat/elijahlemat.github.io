@@ -1,11 +1,13 @@
-SITE ELIJAH LE MAT — https://elijahlemat.netlify.app (gratuit)
+SITE EN LIGNE : https://elijahlematd-ai.github.io/elay.jah/ (hébergé gratuitement par GitHub Pages, mis à jour à chaque envoi sur GitHub)
+
+SITE ELIJAH LE MAT — https://elijahlematd-ai.github.io/elay.jah (gratuit)
 MISE EN LIGNE ET RÉFÉRENCEMENT GOOGLE
 =========================================
 
 Contenu du dossier
 - index.html (Accueil), work.html (Work), contact.html (Contact)
 - images/ (toutes les images du site, noms optimisés pour Google)
-- robots.txt et sitemap.xml (déjà réglés sur https://elijahlemat.netlify.app)
+- robots.txt et sitemap.xml (déjà réglés sur https://elijahlematd-ai.github.io/elay.jah)
 - La vidéo des Indes galantes est intégrée dans work.html : elle se lance dans la page, sans redirection (son coupé au départ, règle des navigateurs).
 
 RESTE À COMPLÉTER (dans contact.html, avec un éditeur de texte)
@@ -20,7 +22,7 @@ RESTE À COMPLÉTER (dans contact.html, avec un éditeur de texte)
 ÉTAPE 2 — METTRE LE SITE EN LIGNE (gratuit)
 - Allez sur https://app.netlify.com/drop (créez un compte gratuit)
 - Glissez-déposez le dossier « elijah-le-mat-site » entier : le site est en ligne aussitôt (adresse provisoire en .netlify.app)
-- Dans Netlify : Domain management > Add a domain > elijahlemat.fr
+- Dans Netlify (ancien hébergeur) : Domain management > Add a domain > elijahlemat.fr
 - Netlify vous indique les réglages DNS à copier chez votre registrar (OVH, Gandi…). Le HTTPS s'active tout seul.
 - Comptez de quelques minutes à 24 h pour que elijahlemat.fr pointe vers le site.
 
@@ -28,10 +30,10 @@ RESTE À COMPLÉTER (dans contact.html, avec un éditeur de texte)
 - https://search.google.com/search-console > « Ajouter une propriété » > type « Domaine » > elijahlemat.fr
 - Validez avec l'enregistrement TXT fourni par Google, à ajouter dans les DNS (chez le registrar ou Netlify)
 - Menu « Sitemaps » > saisir « sitemap.xml » > Envoyer
-- Menu « Inspection de l'URL » > https://elijahlemat.netlify.app/ > « Demander une indexation »
+- Menu « Inspection de l'URL » > https://elijahlematd-ai.github.io/elay.jah/ > « Demander une indexation »
 - Comptez quelques jours à 2 semaines pour apparaître dans les résultats.
 - Bonus : Bing Webmaster Tools (https://www.bing.com/webmasters) > importer depuis Google Search Console.
 
 POUR ÊTRE MIEUX TROUVÉE
-- Ajoutez https://elijahlemat.netlify.app à votre profil LinkedIn (Coordonnées + Sélection), Instagram, signature mail.
+- Ajoutez https://elijahlematd-ai.github.io/elay.jah à votre profil LinkedIn (Coordonnées + Sélection), Instagram, signature mail.
 - Demandez à vos collaborateurs (artistes, label Closer43.off…) de mettre un lien vers votre site.
