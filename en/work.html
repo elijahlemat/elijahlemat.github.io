@@ -267,24 +267,26 @@ a{color:#FFFFFF}a:hover{color:#FF4D55}
 </div>
 <style>
 html.fourrure-on,html.fourrure-on *{cursor:none!important}
-#fourrure{position:fixed;left:0;top:0;width:34px;height:39px;pointer-events:none;z-index:2147483647;opacity:0;
-background:var(--fur) 0 0/408px 39px no-repeat;transform-origin:8px 8px;will-change:transform,background-position;
-animation:poils .95s steps(12) infinite;transition:opacity .2s;filter:drop-shadow(0 2px 2px rgba(0,0,0,.25))}
+#fourrure{position:fixed;left:0;top:0;width:20px;height:24px;pointer-events:none;z-index:2147483647;opacity:0;
+transform-origin:2px 1px;will-change:transform;transition:opacity .2s}
+#fourrure svg{display:block;width:20px;height:24px;overflow:visible;animation:led 2.4s ease-in-out infinite}
 #fourrure.on{opacity:1}
-#fourrure.lien{animation-duration:.55s}
-@keyframes poils{to{background-position:-408px 0}}
-@media (prefers-reduced-motion: reduce){#fourrure{animation:none}}
+#fourrure.lien svg{animation-duration:.9s}
+@keyframes led{0%,100%{filter:drop-shadow(0 0 2px #ff6a6a) drop-shadow(0 0 6px #ff1a2b) drop-shadow(0 0 14px rgba(255,20,40,.55))}
+50%{filter:drop-shadow(0 0 3px #ffb0b0) drop-shadow(0 0 10px #ff1a2b) drop-shadow(0 0 22px rgba(255,20,40,.85))}
+92%{filter:drop-shadow(0 0 2px #ff6a6a) drop-shadow(0 0 6px #ff1a2b) drop-shadow(0 0 14px rgba(255,20,40,.55))}
+94%{filter:drop-shadow(0 0 1px #ff6a6a) drop-shadow(0 0 3px #ff1a2b)}
+96%{filter:drop-shadow(0 0 3px #ffb0b0) drop-shadow(0 0 10px #ff1a2b) drop-shadow(0 0 20px rgba(255,20,40,.75))}}
+@media (prefers-reduced-motion: reduce){#fourrure svg{animation:none;filter:drop-shadow(0 0 3px #ff6a6a) drop-shadow(0 0 8px #ff1a2b)}}
 </style>
 <script>
 (function(){
 if(!window.matchMedia||!matchMedia('(hover: hover) and (pointer: fine)').matches)return;
-var d=document.createElement('div');d.id='fourrure';d.setAttribute('aria-hidden','true');
-d.style.setProperty('--fur','url("/images/curseur-fourrure-anim4.png")');
-var img=new Image();img.onload=function(){document.documentElement.classList.add('fourrure-on');document.body.appendChild(d)};
-img.src='/images/curseur-fourrure-anim4.png';
+var d=document.createElement('div');d.id='fourrure';d.setAttribute('aria-hidden','true');d.innerHTML='<svg viewBox="0 0 28 34" aria-hidden="true"><path d="M3 2 L3 26 L9.5 20.2 L13.6 30.4 L17.6 28.8 L13.5 18.8 L22.5 18.8 Z" fill="rgba(255,30,45,.2)" stroke="#ff2a3a" stroke-width="2.6" stroke-linejoin="round"/><path d="M3 2 L3 26 L9.5 20.2 L13.6 30.4 L17.6 28.8 L13.5 18.8 L22.5 18.8 Z" fill="none" stroke="#ffe0e0" stroke-width="0.9" stroke-linejoin="round"/></svg>';
+document.documentElement.classList.add('fourrure-on');document.body.appendChild(d);
 var x=-100,y=-100,px=x,tilt=0,s=1,ts=1,raf=0;
 function draw(){raf=0;var v=x-px;px+=v*.35;tilt+=((Math.max(-14,Math.min(14,v*.6)))-tilt)*.18;s+=(ts-s)*.25;
-d.style.transform='translate3d('+(x-8)+'px,'+(y-8)+'px,0) rotate('+tilt.toFixed(2)+'deg) scale('+s.toFixed(3)+')';
+d.style.transform='translate3d('+(x-2)+'px,'+(y-1)+'px,0) rotate('+tilt.toFixed(2)+'deg) scale('+s.toFixed(3)+')';
 if(Math.abs(tilt)>.05||Math.abs(ts-s)>.002||Math.abs(x-px)>.3)raf=requestAnimationFrame(draw)}
 function go(){if(!raf)raf=requestAnimationFrame(draw)}
 addEventListener('mousemove',function(e){x=e.clientX;y=e.clientY;d.classList.add('on');
