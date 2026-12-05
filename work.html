@@ -267,24 +267,24 @@ a{color:#FFFFFF}a:hover{color:#FF4D55}
 </div>
 <style>
 html.fourrure-on,html.fourrure-on *{cursor:none!important}
-#fourrure{position:fixed;left:0;top:0;width:36px;height:43px;pointer-events:none;z-index:2147483647;opacity:0;
-background:var(--fur) 0 0/432px 43px no-repeat;transform-origin:7px 6px;will-change:transform,background-position;
+#fourrure{position:fixed;left:0;top:0;width:46px;height:53px;pointer-events:none;z-index:2147483647;opacity:0;
+background:var(--fur) 0 0/552px 53px no-repeat;transform-origin:11px 11px;will-change:transform,background-position;
 animation:poils .95s steps(12) infinite;transition:opacity .2s;filter:drop-shadow(0 2px 2px rgba(0,0,0,.25))}
 #fourrure.on{opacity:1}
 #fourrure.lien{animation-duration:.55s}
-@keyframes poils{to{background-position:-432px 0}}
+@keyframes poils{to{background-position:-552px 0}}
 @media (prefers-reduced-motion: reduce){#fourrure{animation:none}}
 </style>
 <script>
 (function(){
 if(!window.matchMedia||!matchMedia('(hover: hover) and (pointer: fine)').matches)return;
 var d=document.createElement('div');d.id='fourrure';d.setAttribute('aria-hidden','true');
-d.style.setProperty('--fur','url("/images/curseur-fourrure-anim3.png")');
+d.style.setProperty('--fur','url("/images/curseur-fourrure-anim4.png")');
 var img=new Image();img.onload=function(){document.documentElement.classList.add('fourrure-on');document.body.appendChild(d)};
-img.src='/images/curseur-fourrure-anim3.png';
+img.src='/images/curseur-fourrure-anim4.png';
 var x=-100,y=-100,px=x,tilt=0,s=1,ts=1,raf=0;
 function draw(){raf=0;var v=x-px;px+=v*.35;tilt+=((Math.max(-14,Math.min(14,v*.6)))-tilt)*.18;s+=(ts-s)*.25;
-d.style.transform='translate3d('+(x-7)+'px,'+(y-6)+'px,0) rotate('+tilt.toFixed(2)+'deg) scale('+s.toFixed(3)+')';
+d.style.transform='translate3d('+(x-11)+'px,'+(y-11)+'px,0) rotate('+tilt.toFixed(2)+'deg) scale('+s.toFixed(3)+')';
 if(Math.abs(tilt)>.05||Math.abs(ts-s)>.002||Math.abs(x-px)>.3)raf=requestAnimationFrame(draw)}
 function go(){if(!raf)raf=requestAnimationFrame(draw)}
 addEventListener('mousemove',function(e){x=e.clientX;y=e.clientY;d.classList.add('on');
