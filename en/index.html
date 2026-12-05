@@ -20,6 +20,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Pinyon+Script&amp;family=DM+Serif+Display:ital@0;1&amp;family=Inter:wght@400;500;600&amp;display=swap">
 <style>
+@keyframes coeur{0%,100%{transform:translateY(0) rotate(-2deg) scale(1)}12%{transform:translateY(-3px) rotate(-1deg) scale(1.07)}22%{transform:translateY(-4px) rotate(0) scale(1)}32%{transform:translateY(-5px) rotate(0) scale(1.05)}50%{transform:translateY(-10px) rotate(2deg) scale(1)}75%{transform:translateY(-4px) rotate(0) scale(1)}}.coeur{animation:coeur 4.2s cubic-bezier(.45,0,.35,1) infinite;transform-origin:50% 60%;will-change:transform;filter:drop-shadow(0 10px 14px rgba(0,0,0,.28))}.coeur.c2{animation-delay:-1.05s}.coeur.c3{animation-delay:-2.1s}.coeur.c4{animation-delay:-3.15s}a:hover .coeur,.coeur:hover{animation-duration:1.6s}@media (prefers-reduced-motion: reduce){.coeur{animation:none}}
 html,body,*{cursor:url(../images/curseur-fourrure.png) 2 0,auto}
 a,a *,button,iframe{cursor:url(../images/curseur-fourrure-lien.png) 2 0,pointer}
 body{margin:0;background:#4A0F13}
@@ -106,7 +107,7 @@ a{color:#FFFFFF}a:hover{color:#FF4D55}
 <img src="../images/visuel-bisous-story.jpg" alt="Bisous story, 3D typographic heart" style="width: 300px; aspect-ratio: 3 / 4; object-fit: cover; display: block">
 </div>
 <div style="flex: 0 0 300px; margin-left: 20px">
-<img src="../images/bisous-logos.png" alt="My Bisous logos: four cut-out typographic hearts" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; display: block">
+<div role="img" aria-label="My Bisous logos: four cut-out typographic hearts" style="width: 100%; aspect-ratio: 3 / 4; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 14px; padding: 18px 10px; box-sizing: border-box"><img class="coeur c1" src="../images/bisous-piste-shipping-free.png" alt="“Shipping Free” heart, sky blue 3D" style="width: 100%; height: 100%; object-fit: contain; display: block"><img class="coeur c2" src="../images/bisous-piste-bisous-bleu.png" alt="“Bisous Bisous” heart, deep blue ink" style="width: 100%; height: 100%; object-fit: contain; display: block"><img class="coeur c3" src="../images/bisous-piste-bisous-chrome.png" alt="“Bisous Bisous” heart, chrome effect" style="width: 100%; height: 100%; object-fit: contain; display: block"><img class="coeur c4" src="../images/bisous-piste-bisous-bordeaux.png" alt="“Bisous Bisous” heart, burgundy" style="width: 100%; height: 100%; object-fit: contain; display: block"></div>
 </div>
 <div style="flex: 1 1 340px; min-width: 0; padding: 0 0 0 32px; display: flex; flex-direction: column; gap: 20px; align-self: stretch">
 <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: clamp(40px, 4vw, 60px); line-height: 1; letter-spacing: -0.01em">Type as material: my graphic work</h3>
@@ -154,7 +155,7 @@ a{color:#FFFFFF}a:hover{color:#FF4D55}
 <span style="font-size: 13px; color: #E9D3D3; margin-top: -10px">Fictional project — Snake Eyes video AD</span>
 </a>
 <a class="card" href="work.html" style="display: flex; flex-direction: column; gap: 14px">
-<div style="overflow: hidden; position: relative"><img src="../images/bisous-logos.png" alt="Graphic design" style="width: 100%; aspect-ratio: 3 / 4; object-fit: contain; display: block"><span style="position: absolute; left: 14px; right: 14px; bottom: 12px; display: flex; justify-content: space-between; font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color: #FFFFFF; text-shadow: 0 1px 6px rgba(0,0,0,.6)"><span>02 · Graphic design</span><span aria-hidden="true">→</span></span></div>
+<div style="overflow: hidden; position: relative"><img class="coeur" src="../images/bisous-logos.png" alt="Graphic design" style="width: 100%; aspect-ratio: 3 / 4; object-fit: contain; display: block"><span style="position: absolute; left: 14px; right: 14px; bottom: 12px; display: flex; justify-content: space-between; font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color: #FFFFFF; text-shadow: 0 1px 6px rgba(0,0,0,.6)"><span>02 · Graphic design</span><span aria-hidden="true">→</span></span></div>
 <span style="font-family: 'DM Serif Display', serif; font-size: 20px">Graphic design</span>
 <span style="font-size: 13px; color: #E9D3D3; margin-top: -10px">Type, collage, 3D</span>
 </a>
